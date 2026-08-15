@@ -1,0 +1,384 @@
+/* ========================================
+   KEUNGGULAN - NAVBAR
+   DESKTOP ONLY
+   ======================================== */
+
+@media (min-width: 992px) {
+  .keunggulan-page .navbar {
+    width: 100%;
+    min-height: 80px;
+    padding: 0 32px;
+
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+
+  .keunggulan-page .navbar > .container-fluid {
+    width: 100%;
+    max-width: none;
+
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+
+  .keunggulan-page .navbar-brand {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .keunggulan-page .navbar-collapse {
+    flex: 1 1 auto;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end;
+
+    flex-wrap: nowrap !important;
+  }
+
+  .keunggulan-page .navbar-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+
+    margin-left: auto;
+  }
+
+  .keunggulan-page .navbar-nav .nav-item {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .keunggulan-page .navbar-nav .nav-link {
+    white-space: nowrap;
+  }
+
+  .keunggulan-page .navbar-buttons {
+    flex: 0 0 auto;
+    margin-left: 24px;
+    white-space: nowrap;
+  }
+}
+
+/* ========================================
+   KEUNGGULAN PAGE
+   ======================================== */
+
+.keunggulan-page {
+  background-color: #ffffff;
+  color: #24262b;
+}
+
+/* HERO */
+.keunggulan-hero {
+  min-height: 520px;
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+
+  display: flex;
+  align-items: center;
+
+  position: relative;
+
+  background-image: url("../../images/titaniumhero.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.keunggulan-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.keunggulan-hero .mbr-section-title {
+  color: #ffffff;
+}
+
+.keunggulan-hero .mbr-section-subtitle {
+  color: #ffffff;
+}
+
+.keunggulan-hero .mbr-text {
+  color: #ffffff;
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+.keunggulan-hero .label-text,
+.keunggulan-hero .label-text-2 {
+  color: #ffffff;
+}
+
+/* INTRO */
+.keunggulan-intro {
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+  background-color: #ffffff;
+}
+
+.keunggulan-intro .label-text {
+  color: #777777;
+  letter-spacing: 0.08em;
+}
+
+.keunggulan-intro .mbr-section-title {
+  color: #24262b;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.keunggulan-intro .mbr-text {
+  color: #55585d;
+  max-width: 700px;
+  margin: 1.5rem auto 0;
+  line-height: 1.7;
+}
+
+/* ADVANTAGES */
+.keunggulan-list {
+  padding-top: 3rem;
+  padding-bottom: 6rem;
+  background-color: #ffffff;
+}
+
+.keunggulan-list .cards-row {
+  row-gap: 32px;
+}
+
+.keunggulan-list .card {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.keunggulan-list .card-wrapper {
+  height: 100%;
+  padding: 2.5rem 2rem;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.keunggulan-list .iconfont-wrapper {
+  margin-bottom: 1.5rem;
+}
+
+.keunggulan-list .iconfont-wrapper .mbr-iconfont {
+  font-size: 3rem;
+  color: #24262b;
+}
+
+.keunggulan-list .card-title {
+  color: #24262b;
+  margin-bottom: 12px;
+}
+
+.keunggulan-list .card-text {
+  color: #55585d;
+  line-height: 1.6;
+}
+
+/* DETAIL SECTION */
+.keunggulan-detail {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #efefef;
+}
+
+.keunggulan-detail .card-wrap {
+  min-height: 420px;
+  padding: 3rem;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.keunggulan-detail .card-1 .card-wrap {
+  background-image: url("../../images/titanium-8.jpg");
+}
+
+.keunggulan-detail .card-2 .card-wrap {
+  background-image: url("../../images/titanium-1.jpg");
+}
+
+.keunggulan-detail .card-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 22, 24, 0.45);
+}
+
+.keunggulan-detail .item-content {
+  position: relative;
+  z-index: 1;
+}
+
+.keunggulan-detail .card-title-1,
+.keunggulan-detail .card-title-2,
+.keunggulan-detail .card-subtitle-1,
+.keunggulan-detail .card-subtitle-2,
+.keunggulan-detail .card-text-1,
+.keunggulan-detail .card-text-2 {
+  color: #ffffff;
+}
+
+.keunggulan-detail .card-subtitle-1,
+.keunggulan-detail .card-subtitle-2 {
+  margin-top: 12px;
+}
+
+.keunggulan-detail .card-text-1,
+.keunggulan-detail .card-text-2 {
+  margin-top: 16px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   DETAIL SECTION - MOBILE
+   ======================================== */
+
+@media (max-width: 767px) {
+  .keunggulan-detail {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .keunggulan-detail .cards-row {
+    row-gap: 16px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .keunggulan-detail .card {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .keunggulan-detail .card-wrap {
+    min-height: 290px;
+    height: 290px;
+    padding: 1.5rem;
+
+    align-items: flex-end;
+
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+  /* Card 1 */
+  .keunggulan-detail .card-1 .card-wrap {
+    background-position: 65% center;
+  }
+
+  /* Card 2 */
+  .keunggulan-detail .card-2 .card-wrap {
+    background-position: 45% center;
+  }
+
+  /* Overlay */
+  .keunggulan-detail .card-wrap::before {
+    background: rgba(20, 22, 24, 0.52);
+  }
+
+  .keunggulan-detail .item-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .keunggulan-detail .card-title-1,
+  .keunggulan-detail .card-title-2 {
+    font-size: 0.8rem;
+    line-height: 1.2;
+  }
+
+  .keunggulan-detail .card-subtitle-1,
+  .keunggulan-detail .card-subtitle-2 {
+    margin-top: 0.6rem;
+    font-size: 1.65rem;
+    line-height: 1.05;
+  }
+
+  .keunggulan-detail .card-text-1,
+  .keunggulan-detail .card-text-2 {
+    margin-top: 0.9rem;
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+}
+
+/* CTA */
+.keunggulan-cta {
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.keunggulan-cta .label-text {
+  color: #777777;
+  letter-spacing: 0.08em;
+}
+
+.keunggulan-cta .mbr-section-title {
+  color: #24262b;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.keunggulan-cta .mbr-text {
+  color: #55585d;
+  max-width: 650px;
+  margin: 1.5rem auto;
+  line-height: 1.7;
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .keunggulan-hero {
+    min-height: 600px;
+    padding-top: 8rem;
+    padding-bottom: 5rem;
+    background-position: 70% center;
+  }
+
+  .keunggulan-hero .col-content {
+    text-align: center;
+  }
+
+  .keunggulan-hero .mbr-section-title {
+    font-size: 2.8rem;
+  }
+
+  .keunggulan-intro {
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+  }
+
+  .keunggulan-list {
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+  }
+
+  .keunggulan-list .card-wrapper {
+    padding: 2rem 1.5rem;
+  }
+
+  .keunggulan-detail {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .keunggulan-detail .card-wrap {
+    min-height: 360px;
+    padding: 2rem;
+  }
+
+  .keunggulan-cta {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}

@@ -1287,11 +1287,16 @@ a:hover {
 .cid-tDSzcKy6aT {
   padding-top: 10rem;
   padding-bottom: 10rem;
-  background-image: url("../../images/webwxgetmsgimg.jpg");
+  background-image: url("../../images/titaniumhero.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
 }
+
 .cid-tDSzcKy6aT .mbr-fallback-image.disabled {
   display: none;
 }
+
 .cid-tDSzcKy6aT .mbr-fallback-image {
   display: block;
   background-size: cover;
@@ -1301,38 +1306,54 @@ a:hover {
   position: absolute;
   top: 0;
 }
-@media (max-width: 767px) {
-  .cid-tDSzcKy6aT .col-content {
-    text-align: center;
-  }
-}
+
 .cid-tDSzcKy6aT .label-container {
   margin-bottom: 16px;
 }
+
 .cid-tDSzcKy6aT .label-text {
   color: #ffffff;
 }
+
 .cid-tDSzcKy6aT .label-text-2 {
   color: #ffffff;
 }
+
 .cid-tDSzcKy6aT .mbr-section-title {
   color: #ffffff;
 }
+
 .cid-tDSzcKy6aT .text-container {
   margin-top: 24px;
 }
+
 .cid-tDSzcKy6aT .mbr-section-subtitle {
   color: #ffffff;
 }
+
 .cid-tDSzcKy6aT .mbr-text {
-  color: #b79b6c;
+  color: #ffffff;
 }
+
 .cid-tDSzcKy6aT .mbr-section-btn {
   margin-top: 28px;
 }
-.cid-tDSzcKy6aT .mbr-text,
+
 .cid-tDSzcKy6aT .mbr-section-btn {
   color: #ffffff;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .cid-tDSzcKy6aT {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-position: 72% center;
+  }
+
+  .cid-tDSzcKy6aT .col-content {
+    text-align: center;
+  }
 }
 .cid-tDSzzuMiNe {
   padding-top: 3rem;
@@ -1391,9 +1412,11 @@ a:hover {
   padding-bottom: 3rem;
   background-color: #efefef;
 }
+
 .cid-tDSzIIcSpW .mbr-fallback-image.disabled {
   display: none;
 }
+
 .cid-tDSzIIcSpW .mbr-fallback-image {
   display: block;
   background-size: cover;
@@ -1403,19 +1426,24 @@ a:hover {
   position: absolute;
   top: 0;
 }
+
 .cid-tDSzIIcSpW .mbr-section-head {
   margin-bottom: 32px;
 }
+
 .cid-tDSzIIcSpW .mbr-section-title {
   color: #24262b;
 }
+
 .cid-tDSzIIcSpW .mbr-section-subtitle {
   color: #24262b;
 }
+
 .cid-tDSzIIcSpW .cards-row {
   align-items: stretch;
   row-gap: 32px;
 }
+
 .cid-tDSzIIcSpW .card {
   display: flex;
   justify-content: center;
@@ -1424,7 +1452,9 @@ a:hover {
   border-radius: 0;
   min-height: 380px;
 }
+
 .cid-tDSzIIcSpW .card-wrap {
+  position: relative;
   display: flex;
   justify-content: flex-start;
   align-items: flex-start;
@@ -1434,52 +1464,93 @@ a:hover {
   transition: 0.3s all;
   background-size: cover;
   background-position: center;
+  overflow: hidden;
 }
+
+/* Overlay */
+.cid-tDSzIIcSpW .card-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 22, 24, 0.32);
+  z-index: 0;
+}
+
+/* Konten di atas overlay */
 .cid-tDSzIIcSpW .item-content {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   width: 100%;
   height: 100%;
 }
+
 @media (max-width: 767px) {
   .cid-tDSzIIcSpW .item-content {
     text-align: center;
   }
 }
-.cid-tDSzIIcSpW .card-title-1 {
-  color: #ffffff;
+
+/* Semua teks putih */
+.cid-tDSzIIcSpW .card-title-1,
+.cid-tDSzIIcSpW .card-title-2,
+.cid-tDSzIIcSpW .card-subtitle-1,
+.cid-tDSzIIcSpW .card-subtitle-2,
+.cid-tDSzIIcSpW .card-text-1,
+.cid-tDSzIIcSpW .card-text-2 {
+  color: #ffffff !important;
 }
-.cid-tDSzIIcSpW .card-title-2 {
-  color: #24262b;
-}
-.cid-tDSzIIcSpW .card-subtitle-1 {
-  margin-top: 16px;
-  color: #ffffff;
-}
+
+/* Spacing */
+.cid-tDSzIIcSpW .card-subtitle-1,
 .cid-tDSzIIcSpW .card-subtitle-2 {
   margin-top: 16px;
-  color: #24262b;
 }
-.cid-tDSzIIcSpW .card-text-1 {
-  color: #24262b;
-}
+
+.cid-tDSzIIcSpW .card-text-1,
 .cid-tDSzIIcSpW .card-text-2 {
-  color: #24262b;
+  margin-top: 10px;
 }
+
 .cid-tDSzIIcSpW .mbr-section-btn {
   margin-top: auto;
   padding-top: 14px;
 }
+
+/* Background images */
 .cid-tDSzIIcSpW .card-1 .card-wrap {
-  background-image: url("../../images/mbr-1920x1445.jpg");
+  background-image: url("../../images/titanium-4.jpg");
 }
+
 .cid-tDSzIIcSpW .card-2 .card-wrap {
-  background-image: url("../../images/mbr-2-1920x1280.jpg");
+  background-image: url("../../images/titanium-3.jpg");
 }
-.cid-tDSzIIcSpW .card-text-1,
-.cid-tDSzIIcSpW .mbr-section-btn-1 {
+
+/* Button */
+.cid-tDSzIIcSpW .mbr-section-btn-1 .btn,
+.cid-tDSzIIcSpW .mbr-section-btn-2 .btn {
   color: #ffffff;
+  background-color: #24262b;
+  border-color: #24262b;
 }
+
+.cid-tDSzIIcSpW .mbr-section-btn-1 .btn:hover,
+.cid-tDSzIIcSpW .mbr-section-btn-2 .btn:hover {
+  color: #ffffff;
+  background-color: #33363b;
+  border-color: #33363b;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .cid-tDSzIIcSpW .card-title-1,
+  .cid-tDSzIIcSpW .card-title-2 {
+    font-size: 2rem;
+    line-height: 1.05;
+  }
+}
+
 .cid-tDSA79Z3bX {
   padding-top: 3rem;
   padding-bottom: 3rem;
@@ -1523,11 +1594,15 @@ a:hover {
   overflow: hidden;
   flex-shrink: 0;
   width: 100%;
+  height: 280px;
+  background-color: #ffffff;
 }
 .cid-tDSA79Z3bX img {
   width: 100%;
-  aspect-ratio: calc(404 / (75 * 10));
-  object-fit: cover;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
 }
 .cid-tDSA79Z3bX .mbr-section-btn {
   position: absolute;
@@ -1559,14 +1634,17 @@ a:hover {
 }
 .cid-tDSA79Z3bX .item-title {
   color: #24262b;
+  font-weight: 700;
+  font-size: 1.1rem;
 }
 .cid-tDSA79Z3bX .item-subtitle {
-  color: #24262b;
-  margin-top: 2px;
+  color: #55585d;
+  margin-top: 6px;
 }
 .cid-tDSA79Z3bX .mbr-text {
   color: #24262b;
 }
+
 .cid-tDSAJ0Tlem {
   padding-top: 3rem;
   padding-bottom: 3rem;
