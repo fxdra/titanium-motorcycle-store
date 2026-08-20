@@ -1,0 +1,271 @@
+/* =========================================================
+   PRODUCT PAGE
+========================================================= */
+
+/* =========================================================
+   PRODUCT HERO
+========================================================= */
+
+.cid-product-hero {
+  padding-top: 7rem;
+  padding-bottom: 5rem;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.cid-product-hero .content-wrap {
+  padding-right: 3rem;
+}
+
+.cid-product-hero .mbr-section-title {
+  color: #24262b;
+  margin-bottom: 1.25rem;
+}
+
+.cid-product-hero .mbr-text {
+  color: #666666;
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+.cid-product-hero .image-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.cid-product-hero .image-wrapper img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================================================
+   PRODUCT LIST
+========================================================= */
+
+.cid-product-list {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #f7f7f7;
+  overflow: hidden;
+}
+
+.cid-product-list .mbr-section-head {
+  margin-bottom: 3rem;
+}
+
+.cid-product-list .mbr-section-title {
+  color: #24262b;
+  margin-bottom: 0.75rem;
+}
+
+.cid-product-list .mbr-section-subtitle {
+  color: #666666;
+}
+
+.cid-product-list .row {
+  row-gap: 2rem;
+}
+
+/* =========================================================
+   PRODUCT CARD
+========================================================= */
+
+.cid-product-list .product-card {
+  height: 100%;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.cid-product-list .product-image {
+  width: 100%;
+  overflow: hidden;
+}
+
+.cid-product-list .product-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* Hover image */
+
+.cid-product-list .product-card:hover .product-image img {
+  transform: scale(1.04);
+}
+
+/* Product content */
+
+.cid-product-list .product-content {
+  padding: 1.75rem;
+}
+
+.cid-product-list .product-category {
+  color: #b79b6c;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.cid-product-list .product-title {
+  color: #24262b;
+  margin-bottom: 0.75rem;
+}
+
+.cid-product-list .product-description {
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* =========================================================
+   PRODUCT BUTTON
+========================================================= */
+
+.cid-product-list .product-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.75rem 1.5rem;
+
+  background-color: #33363b;
+  color: #ffffff;
+
+  text-decoration: none;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.cid-product-list .product-button:hover {
+  background-color: #b79b6c;
+  color: #ffffff;
+}
+
+/* =========================================================
+   PRODUCT CTA
+========================================================= */
+
+.cid-product-cta {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #33363b;
+  overflow: hidden;
+}
+
+.cid-product-cta .content-wrap {
+  padding-right: 3rem;
+}
+
+.cid-product-cta .mbr-section-title {
+  color: #b79b6c;
+  margin-bottom: 1rem;
+}
+
+.cid-product-cta .mbr-section-subtitle {
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+}
+
+.cid-product-cta .comment-text {
+  color: #dddddd;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.cid-product-cta .img-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.cid-product-cta .img-wrap img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+  .cid-product-hero {
+    padding-top: 6rem;
+    padding-bottom: 4rem;
+  }
+
+  .cid-product-hero .content-wrap {
+    padding-right: 0;
+    margin-bottom: 2.5rem;
+  }
+
+  .cid-product-hero .image-wrapper img {
+    height: 400px;
+  }
+
+  .cid-product-list {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .cid-product-cta {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .cid-product-cta .content-wrap {
+    padding-right: 0;
+    margin-bottom: 2.5rem;
+  }
+
+  .cid-product-cta .img-wrap img {
+    height: 320px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+  .cid-product-hero {
+    padding-top: 5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .cid-product-hero .image-wrapper img {
+    height: 300px;
+  }
+
+  .cid-product-list {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .cid-product-list .mbr-section-head {
+    margin-bottom: 2rem;
+  }
+
+  .cid-product-list .product-image img {
+    height: 280px;
+  }
+
+  .cid-product-list .product-content {
+    padding: 1.5rem;
+  }
+
+  .cid-product-cta {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .cid-product-cta .img-wrap img {
+    height: 280px;
+  }
+}
